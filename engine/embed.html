@@ -299,23 +299,24 @@
 
     confirmShareBtn.addEventListener('click', () => {
       if (!pendingSharePayload) return;
-appendMessage(
-'SUBSTRATE CONTEXT (CONFIRMED)',
-'READ-ONLY POINTER',
-Resource: ${pendingSharePayload.resourceId} | Snapshot: dist/topology.snapshot.json,
-'context'
-);
-pendingSharePayload = null;
-confirmBar.classList.remove('active');
-});
-document.getElementById('composer').addEventListener('submit', (e) => {
-e.preventDefault();
-const input = document.getElementById('chatInput');
-const val = input.value.trim();
-if (!val) return;
-appendMessage('OPERATOR', new Date().toLocaleTimeString(), val);
-input.value = '';
-});
+      appendMessage(
+        'SUBSTRATE CONTEXT (CONFIRMED)',
+        'READ-ONLY POINTER',
+        `Resource: ${pendingSharePayload.resourceId} | Snapshot: dist/topology.snapshot.json`,
+        'context'
+      );
+      pendingSharePayload = null;
+      confirmBar.classList.remove('active');
+    });
 
-
-
+    document.getElementById('composer').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = document.getElementById('chatInput');
+      const val = input.value.trim();
+      if (!val) return;
+      appendMessage('OPERATOR', new Date().toLocaleTimeString(), val);
+      input.value = '';
+    });
+  </script>
+</body>
+</html>
