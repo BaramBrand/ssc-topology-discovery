@@ -1,0 +1,47 @@
+{
+  "buildId": "SSC-TOPOLOGY-DISCOVERY-2026-12-30-LOCAL-001",
+  "status": "LOCAL_BUILD_COMPLETE_FACTORY_DISPATCH_PENDING",
+  "builtAt": "2026-12-30",
+  "sourceRevision": "catalog-captured-2026-12-30",
+  "inputs": [
+    "catalog/catalog.json",
+    "engine/topology-discovery.js",
+    "engine/substrate-map-core.js",
+    "engine/substrate-map-ui.js",
+    "spec/SUBSTRATE_MINIMAP_CHAT_EMBED_SPEC.md"
+  ],
+  "outputs": [
+    "dist/topology.snapshot.json"
+  ],
+  "validation": {
+    "schemaErrors": 0,
+    "deterministicOrdering": true,
+    "untrustedStringsRemainData": true,
+    "secretNamedFieldsExcluded": true,
+    "dispatchEnabled": false,
+    "productionMutationEnabled": false
+  },
+  "counts": {
+    "nodes": 575,
+    "edges": 75,
+    "unresolvedEdges": 0,
+    "nodeStatuses": {
+      "BLOCKED": 29,
+      "SOURCE_ONLY": 115,
+      "PARTIAL": 391,
+      "HISTORICAL": 21,
+      "VERIFIED_LIVE": 19
+    },
+    "edgeStatuses": {
+      "DECLARED_ONLY": 73,
+      "HISTORICAL": 1,
+      "BLOCKED": 1
+    }
+  },
+  "limits": [
+    "Static catalogue projection only; not a live service feed.",
+    "Worker/agent/runner status requires run or lease plus heartbeat/trace/receipt evidence.",
+    "No authenticated Factory runner was started or consumed.",
+    "No canonical repository or PR was changed."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "packetId": "SSC-TOPOLOGY-DISCOVERY-FACTORY-INPUT-2026-12-30",
+  "buildId": "SSC-TOPOLOGY-DISCOVERY-2026-12-30-LOCAL-001",
+  "schemaVersion": "ssc.factory-input.v1",
+  "project": "SSC",
+  "target": "canonical SSC Main Factory",
+  "state": "LOCAL_BUILD_COMPLETE_FACTORY_DISPATCH_PENDING",
+  "mode": "read-only-discovery-build",
+  "contains": ["catalog/catalog.json", "engine/topology-discovery.js", "engine/substrate-map-core.js", "engine/substrate-map-ui.js", "engine/index.html", "spec/SUBSTRATE_MINIMAP_CHAT_EMBED_SPEC.md", "spec/FACTORY_BUILD_HANDOFF.md", "tests/", "dist/topology.snapshot.json", "dist/BUILD_REPORT.json"],
+  "authority": {"taskAuthority":"canonical SSC coordinator/D1", "mapAuthority":"read-only derived view", "seedBrain":"separate inference/blackboard subsystem", "vector":"semantic retrieval only", "pcg":"independent authority", "revenueFoundry":"independent authority"},
+  "dispatchAllowed": false,
+  "productionMutationAllowed": false,
+  "paidComputeAllowed": false
+}
